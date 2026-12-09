@@ -11,6 +11,9 @@ robustness, and computational performance.
 The study evaluates TAPTRv3, AllTracker, and AnthroTAP against existing
 tracking architectures presented in the TAPVid360 research paper.
 
+The .ipynb file that contains the code used for testing should be run on 
+Google Collab with a T4 GPU in order to replicate the results obtained.
+
 ## Research Resources
 
 - [TAPVid360 – Research Paper and Project Page](https://finlay-hudson.github.io/tapvid360/)
